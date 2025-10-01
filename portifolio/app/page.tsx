@@ -1,0 +1,24 @@
+import Image from "next/image";
+
+export default function Home() {
+  return (
+   <main className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600">
+    <div className="container mx-auto px-4 py-16">
+       <div className="text-center text-white">
+        <hi className="text-5x1 font-bold mb-4">Meu portifolio online!</hi>
+         <p className="text-xl mb-8">
+          Meu primeiro deploy com Next.js e Vercel
+         </p>
+       </div>
+        <div className="bg-white/20 backdrop-blur rounded-lg p-8">
+        <h2 className="text-2x1 font-semibold mb-4">
+          Sobre mim
+        </h2>
+         <p className="text-lg">
+           Desenvolvedor web Full Stack aprendendo a colocar aplicações
+         </p>
+        </div>
+    </div>
+   </main>
+  );
+}
